@@ -20,7 +20,7 @@
     "express-session": "^1.17.3",
     "moment": "^2.29.4",
     "pg": "^8.11.3",
-    "ws": "^8.14.2"
+    "ws": "^8.20.1"
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
